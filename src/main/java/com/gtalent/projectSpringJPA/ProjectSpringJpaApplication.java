@@ -1,0 +1,13 @@
+package com.gtalent.projectSpringJPA;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class ProjectSpringJpaApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(ProjectSpringJpaApplication.class, args);
+	}
+
+}

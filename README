@@ -1,28 +1,18 @@
-1. getALL()
-Method: GET
-URL: http://localhost:8080/api/books
+# Spring Boot JPA 整合與 RESTful API 實踐 (Project Spring JPA)
 
-2. getBookById()
-Method: GET
-URL: http://localhost:8080/api/books/{id}
+本專案是一個基於 **Spring Boot** 開發的後端系統，核心目標在於深入實作 **Spring Data JPA** 的資料持久化技術，並透過 **RESTful 架構** 提供標準化的資料存取介面。
 
-3. createBook()
-Method: POST
-URL: http://localhost:8080/api/books
-Body:
-{
-    "title": "Java Project",
-    "description": "Insert data into Java Spring data JPA"
-}
+## 🌟 專案核心價值
 
-4. updateBook()
-Method: UPDATE
-URL: http://localhost:8080/api/books/{id}
+本專案不只是基礎的 CRUD 練習，更著重於以下技術細節：
+1. **高效開發**: 透過繼承 `JpaRepository` 實作零配置的資料存取，展現對 Spring 生態系的熟練度。
+2. **標準化溝通**: 遵循 RESTful 設計規範，確保 API 路徑語意清晰，提升前後端開發的協作效率。
+3. **資料嚴謹性**: 利用 JPA 註解（如 `@Column`, `@Id`）精確定義資料庫約束，確保數據的一致性與安全性。
 
-5. deleteBook()
-Method: DELETE
-URL: http://localhost:8080/api/books/{id}
+## 🛠 技術棧 (Tech Stack)
 
-6. deleteAllBooks
-Method: DELETE
-URL: http://localhost:8080/api/books
+* **後端框架**: Spring Boot 3.x
+* **資料持久化**: Spring Data JPA / Hibernate
+* **資料庫**: MySQL
+* **API 規範**: RESTful Architecture (GET, POST, PUT, DELETE)
+* **依賴管理**: Maven
